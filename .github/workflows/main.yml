@@ -32,12 +32,12 @@ jobs:
       # Runs a single echo command using the runners shell
       - run: echo Entering Django CI/CD Pipeline!
       
-      # Uses the action setup-python@v2, specifying version 3.9
-      # This installs Python 3.9 to the runner environment
-      - name: Set up Python 3.9
+      # Uses the action setup-python@v2, specifying version 3.10
+      # This installs Python 3.10 to the runner environment
+      - name: Set up Python 3.10
         uses: actions/setup-python@v2
         with:
-          python-version: 3.9         
+          python-version: 3.10         
       # Runs a set of commands to install dependencies in the runner environment
       - name: Install dependencies
         run: |
